@@ -4,7 +4,7 @@ This folder contains the project proposal for TailorEase – Digital Tailoring &
 
 ## Project Documents
 
-* [View Proposal (PDF)](./TailorEase_Proposal_V2.pdf)
-* - [View Proposal (Word Document)](./TailorEase_Proposal_V2.docx)
+- [View Proposal (PDF)](./Tailor-Ease%20proposal%28M1%29.pdf)
+- [View Proposal (Word Document)](./Tailor-Ease%20proposal%28M1%29.docx)
 
 
