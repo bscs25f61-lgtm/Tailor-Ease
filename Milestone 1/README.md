@@ -10,5 +10,5 @@ This folder contains the original and updated proposals for the TailorEase – D
 
 ## Updated Proposal – Version 2
 
--[View Proposal V2 (PDF)](./Milestone%201/Proposal_V2.pdf)
-- [Download Proposal V2 (Word)](./Milestone%201/Proposal_V2.docx)
+-[View Proposal V2 (PDF)](./Milestone%201/PROPOSAL_V2....pdf)
+- [Download Proposal V2 (Word)](./Milestone%201/PROPOSAL_V2....docx)
