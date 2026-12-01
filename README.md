@@ -1,6 +1,6 @@
 # TailorEase – Digital Tailoring & Order Management System
 
-An Android mobile application that helps one tailoring-shop owner manage customers, Shalwar Kameez measurements, orders, payments, and backups in one place.
+TailorEase is an Android application that helps a tailoring shop owner keep customer details, Shalwar Kameez measurements, orders, payments, and backups in one place on his phone.
 
 **Course:** CSC-331 – Software Engineering
 
@@ -8,82 +8,50 @@ An Android mobile application that helps one tailoring-shop owner manage custome
 
 **Submitted To:** Ms. Asiya Batool
 
-**Current Document:** Software Requirements Specification (SRS), Version 1.0 – Milestone 2
+## The Problem
 
-## Project Overview
+A tailoring shop owner handles many small details at the same time: customer contacts, measurements, design instructions, fitting and delivery dates, and money received. When these are written by hand or kept in different places, records get lost, measurements are repeated or mistaken, deadlines are missed, and it becomes hard to know who still owes how much.
 
-A tailoring shop owner often writes customer details, measurements, order instructions, delivery dates, and payments by hand or keeps them in different places. This can cause lost records, wrong measurements, missed deadlines, and confusion about unpaid balances.
+## Our Solution
 
-TailorEase brings these records together in one Android application on the owner’s phone. The owner opens the app with a four-digit PIN and manages everything from there. Records are stored on the phone, so the main functions work without an internet connection.
+TailorEase gathers all of this in one Android app. The owner opens it with a four-digit PIN, enters a customer once, saves the measurements, creates orders, records payments, and sees what needs attention today on a dashboard. Records are stored on the phone, so the app works without an internet connection.
 
-## Who Uses the System
+## Who It Is For
 
 - **Shop owner (Tayyab Haroon):** the only user and the project’s Requirement Provider.
-- **Customers:** do not log in or use the app. The owner enters their information.
+- **Customers:** do not use the app. The owner enters their information.
 
-## Main Features
+## What the App Does
 
-| Module | What it does |
-| --- | --- |
-| **PIN Access and Recovery** | Protects shop records with a four-digit PIN. If the PIN is forgotten, the owner sets a new one by answering a security question. If the answer is also forgotten, the owner can reset the app and restore records from a backup. |
-| **Customer Management** | Add, view, update, and search customer profiles, and see each customer’s previous orders. |
-| **Measurement Management** | Enter Shalwar Kameez measurements manually, add fitting notes, and view previous measurement records. |
-| **Order and Payment Management** | Create and update orders (quantity, design instructions, fitting and delivery dates, status). Record the total price and payments received, and see the payment history and remaining balance. Payments are recorded only, not processed online. |
-| **Dashboard** | Shows active orders, upcoming and overdue deliveries, and unpaid balances. |
-| **Backup and Restore** | The owner creates a backup file manually and may save it to Google Drive. Restoring merges the backup with the records already on the phone without deleting them. |
+- **PIN protection:** Shop records are shown only after the owner enters the PIN. A forgotten PIN can be reset using a security question. If that is also forgotten, the app can be reset and records restored from a backup.
+- **Customers:** Add, view, update, and search customer profiles, and see previous orders.
+- **Measurements:** Save Shalwar Kameez measurements with fitting notes, and view earlier records.
+- **Orders and payments:** Create orders with dates and status, record total price and payments, and see the remaining balance.
+- **Dashboard:** See active orders, upcoming and overdue deliveries, and unpaid balances.
+- **Backup and restore:** Create a backup file manually, keep it on Google Drive if wanted, and restore it later without deleting current records.
 
-## Use Case Diagram
+## What Is Not Included
 
-The SRS includes a use case diagram (Figure 2.1) with the Shop Owner as the only actor. Its use cases are:
-
-Create PIN and Security Question · Enter PIN · Reset Forgotten PIN · Reset Application · Manage Customer Profiles · Manage Measurements · Manage Orders · Record Payments and View Balance · View Dashboard · Create Backup · Restore Backup
-
-## Requirements Summary
-
-- **Functional requirements:** 26 requirements (FR-1.1 to FR-6.4), grouped by the six modules above. Each has an ID, description, input, processing, and output.
-- **Performance requirement:** common record-management actions should complete within a short response time during normal use (NFR-PER-1).
-- **System attributes:** the PIN and security answer must not be stored as plain text (NFR-SEC-1), and saved records must stay on the phone after the app is closed or the phone restarts (NFR-DP-1).
-- **Design constraints:** DC-1 to DC-9 cover the platform, tools, local storage, manual backup, and project scope.
-- **External interfaces:** the Android user interface, the owner’s Android phone, the local SQLite database, and manual file transfer with Google Drive.
-
-## Scope
-
-**Included**
-- One tailoring shop and one owner
-- Android phones only
-- Shalwar Kameez records only (first version)
-- Local storage on the phone, with manual backup and restore
-
-**Not included**
-- Sign-up, staff accounts, customer accounts, or different access levels
+- Staff accounts, customer accounts, sign-up, or different access levels
 - PC web application or iOS application
-- Online payments, automatic SMS/WhatsApp messages, payroll, or advanced inventory management
+- Online payments, automatic SMS or WhatsApp messages, payroll, or advanced inventory management
 - Multiple shop branches
 - Automatic backup or synchronization with Google Drive
 
-## Assumptions and Dependencies
-
-- The owner has an Android phone with enough storage for records and backup files.
-- The owner enters records correctly and creates backups regularly.
-- The Requirement Provider stays available to answer questions and give feedback.
-- Backup transfer depends on the owner’s access to Google Drive and an internet connection.
-- Any detail not defined in Proposal V-2 will depend on clarification from the Requirement Provider.
-
-## Technology Stack
+## Technology
 
 - Android Studio and Android SDK
-- Java
-- XML (screen design)
-- SQLite with SQLiteOpenHelper (local database)
+- Java and XML
+- SQLite (local database)
 - Git and GitHub
 - draw.io (diagrams)
 - Google Drive (manual backup files)
 
-## Development Method
+## How We Work
 
-The team follows the Scrum framework with two-week sprints, sprint planning, daily scrums, sprint reviews, and retrospectives. The Requirement Provider gives feedback on the work during the project.
+The team follows Scrum with two-week sprints, sprint planning, daily scrums, sprint reviews, and retrospectives. We meet the shop owner regularly to confirm requirements and collect feedback, and we keep meeting records in this repository.
 
-## Team Members
+## Team
 
 | Name | Roll No. |
 | --- | --- |
@@ -92,17 +60,17 @@ The team follows the Scrum framework with two-week sprints, sprint planning, dai
 | Izhar Ul Haq | NUM-BSCS-2025-22 |
 | Laiba Zafar Khan | NUM-BSCS-2025-61 |
 
-## Repository Structure
+## Repository Contents
 
-- `Meeting Minutes/` – Records of meetings with the Requirement Provider.
-- `Milestone 1/` – Project proposal (V-2) and milestone documents.
-- `Milestone 2/` – Software Requirements Specification (SRS).
+- `Meeting Minutes/` – Records of meetings with the Requirement Provider
+- `Milestone 1/` – Project proposal and milestone documents
+- `Milestone 2/` – Software Requirements Specification (SRS)
 
-## Project Status
+## Project Progress
 
 | Milestone | Deliverable | Status |
 | --- | --- | --- |
 | Milestone 1 | Project Proposal (V 2.0) | Submitted |
 | Milestone 2 | Software Requirements Specification (V 1.0) | Submitted on 1 December 2026 |
 
-Development has not started yet.
+The project is planned to be completed within one year. Development has not started yet.
