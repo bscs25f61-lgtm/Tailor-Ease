@@ -9,4 +9,4 @@ Mileston 2
 
 it contain 2 meeting minutes 
 
-[View Meeting Minutes (PDF)](./Scanned_20261130-2053%20(2).pdf)
+[View Meeting Minutes (PDF)](./Mileston2(meeting minutes).pdf)
