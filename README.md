@@ -3,8 +3,11 @@
 An Android mobile application that helps one tailoring-shop owner manage customers, Shalwar Kameez measurements, orders, payments, and backups in one place.
 
 **Course:** CSC-331 – Software Engineering
+
 **University:** Namal University, Mianwali (Department of Computer Sciences)
+
 **Submitted To:** Ms. Asiya Batool
+
 **Current Document:** Software Requirements Specification (SRS), Version 1.0 – Milestone 2
 
 ## Project Overview
