@@ -7,4 +7,4 @@ Mileston 1
 
 Mileston 2
 
-[View Meeting Minutes (PDF)](https://github.com/bscs25f61-lgtm/Tailor-Ease/blob/main/Meeting-Minutes/Mileston2(meeting%20minutes).pdf)
+[View Meeting Minutes (PDF)](./Milestone2%28meeting%20minutes%29.pdf)
