@@ -7,6 +7,6 @@ Mileston 1
 
 Mileston 2
 
-it contain 2 meeting minutes 
+ 
 
-[View Meeting Minutes (PDF)](./Mileston2(meeting minutes).pdf)
+- [Milestone 2 – Meeting 1 and Meeting 2 Minutes](Milestone-2-Meeting-Minutes.pdf)
