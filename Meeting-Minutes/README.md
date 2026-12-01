@@ -7,6 +7,4 @@ Mileston 1
 
 Mileston 2
 
- 
-
-- [Milestone 2 – Meeting 1 and Meeting 2 Minutes](Milestone-2-Meeting-Minutes.pdf)
+[View Meeting Minutes (PDF)](./Milestone2%28meeting%20minutes%29.pdf)
