@@ -7,4 +7,4 @@ Mileston 1
 
 Mileston 2
 
-[View Meeting Minutes (PDF)](./Milestone2%28meeting%20minutes%29.pdf)
+[View Meeting Minutes (PDF)](Meeting-Minutes/Mileston2(meeting minutes).pdf)
